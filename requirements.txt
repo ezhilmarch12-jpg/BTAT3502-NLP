@@ -4,5 +4,8 @@ numpy>=1.26
 pandas>=2.1
 matplotlib>=3.8
 scikit-learn>=1.4
+networkx>=3.2
 jupyter
 pytest
+# optional: the BhashaSetu web app (Week 14)
+gradio

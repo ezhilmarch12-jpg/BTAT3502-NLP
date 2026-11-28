@@ -20,19 +20,19 @@ Every week has a slide deck, a PDF lab handout and a Google Colab notebook. Acro
 | Week | Unit | Topics | Notebook |
 |---|---|---|---|
 | 1 | Unit I | Study of language, NLP applications, evaluating NLU systems | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week01/W01_Intro_to_NLP.ipynb) |
-| 2 | Unit I | Levels of language analysis, representations, organization of NLU systems | coming soon |
-| 3 | Unit I / II | Outline of English syntax; grammars and parsing intro (PI-1 due) | coming soon |
-| 4 | Unit II | Top-down and bottom-up parsers, transition network grammars | coming soon |
-| 5 | Unit II | Feature systems, augmented grammars, morphology and the lexicon | coming soon |
-| 6 | Unit II / III | ATNs, Bayes rule, Shannon game, entropy and cross entropy (PI-2 due) | coming soon |
-| 7 | Unit III | Movement phenomenon, handling questions in CFGs | coming soon |
-| 8 | Unit III | Hold mechanisms in ATNs, gap threading | coming soon |
-| 9 | Unit III / IV | Parsing preferences, shift-reduce and deterministic parsers; logical form (PI-3 due) | coming soon |
-| 10 | Unit IV | Word senses, logical form, thematic roles, speech acts, model theory | coming soon |
-| 11 | Unit IV | n-gram language models, evaluation, adaptation, multilingual LMs (PI-4 due) | coming soon |
-| 12 | Unit V | Machine translation survey | coming soon |
-| 13 | Unit V | Anusaraka and automatic summarization | coming soon |
-| 14 | Unit V | Multilingual IR, CLIR, IR evaluation; demo day (PI-5 due) | coming soon |
+| 2 | Unit I | Levels of language analysis, representations, organization of NLU systems | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week02/W02_Levels_of_Analysis.ipynb) |
+| 3 | Unit I / II | Outline of English syntax; grammars and parsing intro (PI-1 due) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week03/W03_English_Syntax.ipynb) |
+| 4 | Unit II | Top-down and bottom-up parsers, transition network grammars | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week04/W04_Parsers_TNG.ipynb) |
+| 5 | Unit II | Feature systems, augmented grammars, morphology and the lexicon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week05/W05_Features_Morphology.ipynb) |
+| 6 | Unit II / III | ATNs, Bayes rule, Shannon game, entropy and cross entropy (PI-2 due) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week06/W06_ATN_Entropy.ipynb) |
+| 7 | Unit III | Movement phenomenon, handling questions in CFGs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week07/W07_Movement_Questions.ipynb) |
+| 8 | Unit III | Hold mechanisms in ATNs, gap threading | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week08/W08_Hold_Gap_Threading.ipynb) |
+| 9 | Unit III / IV | Parsing preferences, shift-reduce and deterministic parsers; logical form (PI-3 due) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week09/W09_ShiftReduce_LogicalForm.ipynb) |
+| 10 | Unit IV | Word senses, logical form, thematic roles, speech acts, model theory | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week10/W10_Semantics.ipynb) |
+| 11 | Unit IV | n-gram language models, evaluation, adaptation, multilingual LMs (PI-4 due) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week11/W11_Language_Models.ipynb) |
+| 12 | Unit V | Machine translation survey | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week12/W12_MT_Survey.ipynb) |
+| 13 | Unit V | Anusaraka and automatic summarization | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week13/W13_Anusaraka_Summarization.ipynb) |
+| 14 | Unit V | Multilingual IR, CLIR, IR evaluation; demo day (PI-5 due) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/week14/W14_CLIR_Demo_Day.ipynb) |
 
 Each `weekNN/` folder holds the notebook (`.ipynb`), the slides (`.pptx` and `.pdf`) and the lab handout (`.pdf`).
 
@@ -49,7 +49,8 @@ cd BTAT3502-NLP
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 jupyter notebook
-python -m pytest tests/        # checks the BhashaSetu modules
+python -m pytest tests/        # end-to-end checks of every BhashaSetu increment
+python -c "from bhashasetu.app import build_ui; build_ui().launch()"   # the web app (pip install gradio)
 ```
 
 ## Repository layout
@@ -75,6 +76,11 @@ BTAT3502-NLP/
 | PI-3 | III | Question understanding with gap tracking | Week 9 |
 | PI-4 | IV | Logical form, word senses, n-gram LM for spelling correction | Week 11 |
 | PI-5 | V | Translation, cross-lingual search, summaries, web UI | Week 14 |
+
+## Sample data
+
+The notices in `bhashasetu/clir/collection.py` and the facts in `bhashasetu/semantics/kb.py` are **sample data written for teaching**
+(every fact value starts with `SAMPLE:`). Replace them with real university notices before demo day.
 
 ## Keys and secrets
 
