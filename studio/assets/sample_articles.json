@@ -1,0 +1,17 @@
+[
+ {
+  "title": "Library extends exam-week hours (sample notice)",
+  "text": "The central library will stay open until midnight during the semester examination weeks. The decision was taken after students asked for more quiet space to prepare for exams. Students must show their identity card at the entrance after 8 pm. The reading hall on the first floor will have extra seats and charging points for laptops. Group study rooms can be booked online one day in advance. The library staff will also run short sessions on finding past question papers in the digital archive. Food is not allowed inside the reading hall, but water bottles are permitted. The extended hours begin on 1 December and end when the last examination is over. Students are requested to keep the library clean and silent. For any problem, students can contact the help desk near the main entrance.",
+  "reference": "The central library will stay open until midnight during exam weeks, with extra seats in the reading hall. Students must show their identity card after 8 pm, and the extended hours run from 1 December until the last exam."
+ },
+ {
+  "title": "How solar panels make electricity",
+  "text": "A solar panel turns sunlight directly into electricity. Each panel is made of many solar cells, usually built from thin layers of silicon. When light falls on a cell, it gives energy to electrons in the silicon. An electric field inside the cell pushes these electrons in one direction, and this flow of electrons is an electric current. The current produced by a panel is direct current, so homes use an inverter to change it into alternating current. Panels work best when they face the sun and are not covered by shade or dust. On cloudy days they still produce some electricity, but much less. Batteries can store the extra electricity made during the day for use at night. Because sunlight is free and produces no smoke, solar power is one of the cleanest sources of energy.",
+  "reference": "Solar panels are made of silicon cells that turn sunlight into electricity: light gives energy to electrons and an electric field drives them as a current. An inverter changes this direct current into alternating current for homes."
+ },
+ {
+  "title": "Machine translation in India",
+  "text": "India has twenty-two scheduled languages and hundreds of other languages and dialects. Machine translation can help people read government notices, health advice and school books in their own language. Early systems in India were rule-based and used dictionaries and grammar rules written by linguists. The Anusaraka project tried a different idea: it showed the reader a layered translation and let the reader fill the gaps. Statistical systems later learned translations from large collections of parallel sentences. Today neural machine translation systems learn from millions of sentence pairs and give much more fluent output. Projects such as IndicTrans and Bhashini build open models and data for Indian languages. However, many Indian languages still have little digital text, which makes good translation hard. Researchers are now collecting more data and testing models with native speakers.",
+  "reference": "Machine translation in India moved from rule-based systems and the layered Anusaraka approach to statistical and now neural systems that learn from parallel sentences. Open projects build models for Indian languages, but many languages still lack digital text."
+ }
+]

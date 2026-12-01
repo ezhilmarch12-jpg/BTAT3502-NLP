@@ -6,6 +6,20 @@ B.Tech CSE (AI & Data Science), VI semester, **The Apollo University**.
 Every week has a slide deck, a PDF lab handout and a Google Colab notebook. Across the semester, student teams build
 **BhashaSetu**, a Telugu–English assistant for cross-lingual question answering and summarization, one Product Increment (PI) per unit.
 
+## BhashaSetu Studio — the whole syllabus in one interactive app
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/notebooks/BhashaSetu_Studio.ipynb)
+
+A Gradio app with **10 tabs, one per syllabus topic**: text explorer, parse trees and CYK chart, morphology and unification,
+shift-reduce parsing and gaps, thematic roles and Lesk, an n-gram mini-LLM, English ↔ Telugu/Hindi translation (rules, IBM Model 1,
+neural), summarization, cross-lingual search and a dataset generator. Every tab shows the algorithm's internal steps.
+Open the badge, choose **Runtime → Run all**, and share the `gradio.live` link with the class.
+
+![BhashaSetu Studio](docs/studio_screenshots/tab07.png)
+
+Details: [`studio/README.md`](studio/README.md) · Classroom script: [`docs/Studio_Demo_Script.md`](docs/Studio_Demo_Script.md) ·
+Mini-projects: [`docs/Studio_Project_Brief.md`](docs/Studio_Project_Brief.md)
+
 ## Instructor
 
 | | |
@@ -61,7 +75,10 @@ BTAT3502-NLP/
 ├── week01 … week14/        slides (.pptx + .pdf), lab handout (.pdf), Colab notebook
 ├── mini-projects/unit1 … unit5/   starter code + task README for each unit's mini project
 ├── bhashasetu/             semester product: pipeline/ parser/ semantics/ lm/ mt/ clir/ summarizer/
-├── tests/                  pytest checks for bhashasetu
+├── studio/                 BhashaSetu Studio: app.py, tabs/ (one file per tab), assets/ (dictionaries, samples)
+├── notebooks/              BhashaSetu_Studio.ipynb — Colab launcher for the studio
+├── docs/                   studio demo script, mini-project brief, screenshots
+├── tests/                  pytest checks for bhashasetu and the studio
 ├── datasets/               download scripts only (no large files in git)
 ├── tools/                  helper scripts for the instructor
 └── requirements.txt

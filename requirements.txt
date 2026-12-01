@@ -9,3 +9,4 @@ jupyter
 pytest
 # optional: the BhashaSetu web app (Week 14)
 gradio
+plotly

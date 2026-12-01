@@ -1,0 +1,185 @@
+{
+ "nouns": {
+  "library": "पुस्तकालय",
+  "exam": "परीक्षा",
+  "exams": "परीक्षाएँ",
+  "semester": "सेमेस्टर",
+  "hostel": "छात्रावास",
+  "fee": "शुल्क",
+  "fees": "शुल्क",
+  "results": "परिणाम",
+  "result": "परिणाम",
+  "office": "कार्यालय",
+  "scholarship": "छात्रवृत्ति",
+  "book": "किताब",
+  "books": "किताबें",
+  "student": "छात्र",
+  "students": "छात्र",
+  "college": "कॉलेज",
+  "university": "विश्वविद्यालय",
+  "bus": "बस",
+  "hall": "हॉल",
+  "date": "तारीख",
+  "class": "कक्षा",
+  "teacher": "शिक्षक",
+  "professor": "प्रोफ़ेसर",
+  "form": "फ़ॉर्म",
+  "water": "पानी",
+  "rice": "चावल",
+  "friend": "दोस्त",
+  "city": "शहर",
+  "hyderabad": "हैदराबाद",
+  "chittoor": "चित्तूर",
+  "ravi": "रवि",
+  "priya": "प्रिया",
+  "india": "भारत",
+  "telugu": "तेलुगु",
+  "english": "अंग्रेज़ी",
+  "language": "भाषा",
+  "pen": "पेन",
+  "letter": "पत्र",
+  "morning": "सुबह",
+  "today": "आज",
+  "tomorrow": "कल",
+  "yesterday": "कल",
+  "receipt": "रसीद",
+  "hall ticket": "हॉल टिकट",
+  "ticket": "टिकट",
+  "lab": "लैब",
+  "computer": "कंप्यूटर",
+  "notes": "नोट्स",
+  "price": "कीमत"
+ },
+ "adjectives": {
+  "last": "अंतिम",
+  "new": "नया",
+  "good": "अच्छा",
+  "big": "बड़ा",
+  "final": "अंतिम",
+  "first": "पहला",
+  "my": "मेरा",
+  "our": "हमारा",
+  "your": "आपका",
+  "his": "उसका",
+  "her": "उसका",
+  "their": "उनका",
+  "this": "यह",
+  "that": "वह",
+  "two": "दो",
+  "three": "तीन"
+ },
+ "wh": {
+  "where": "कहाँ",
+  "when": "कब",
+  "what": "क्या",
+  "who": "कौन",
+  "how much": "कितना",
+  "why": "क्यों",
+  "how": "कैसे"
+ },
+ "pronouns": {
+  "i": [
+   "मैं",
+   "1sg"
+  ],
+  "we": [
+   "हम",
+   "1pl"
+  ],
+  "you": [
+   "आप",
+   "2"
+  ],
+  "he": [
+   "वह",
+   "3m"
+  ],
+  "she": [
+   "वह",
+   "3f"
+  ],
+  "it": [
+   "वह",
+   "3n"
+  ],
+  "they": [
+   "वे",
+   "3pl"
+  ]
+ },
+ "postpositions": {
+  "in": [
+   "में",
+   "separate"
+  ],
+  "at": [
+   "में",
+   "separate"
+  ],
+  "to": [
+   "को",
+   "separate"
+  ],
+  "with": [
+   "से",
+   "separate"
+  ],
+  "from": [
+   "से",
+   "separate"
+  ],
+  "on": [
+   "पर",
+   "separate"
+  ],
+  "for": [
+   "के लिए",
+   "separate"
+  ],
+  "about": [
+   "के बारे में",
+   "separate"
+  ]
+ },
+ "verbs": {
+  "read": {
+   "stem": "पढ़"
+  },
+  "write": {
+   "stem": "लिख"
+  },
+  "go": {
+   "stem": "जा"
+  },
+  "pay": {
+   "stem": "भर"
+  },
+  "come": {
+   "stem": "आ"
+  },
+  "open": {
+   "stem": "खोल"
+  },
+  "eat": {
+   "stem": "खा"
+  },
+  "learn": {
+   "stem": "सीख"
+  },
+  "speak": {
+   "stem": "बोल"
+  },
+  "study": {
+   "stem": "पढ़"
+  },
+  "teach": {
+   "stem": "पढ़ा"
+  },
+  "send": {
+   "stem": "भेज"
+  },
+  "submit": {
+   "stem": "जमा कर"
+  }
+ }
+}

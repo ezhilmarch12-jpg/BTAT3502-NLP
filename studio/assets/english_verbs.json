@@ -1,0 +1,65 @@
+{
+ "forms": {
+  "read": [
+   "reads",
+   "read"
+  ],
+  "write": [
+   "writes",
+   "wrote"
+  ],
+  "go": [
+   "goes",
+   "went"
+  ],
+  "pay": [
+   "pays",
+   "paid"
+  ],
+  "come": [
+   "comes",
+   "came"
+  ],
+  "open": [
+   "opens",
+   "opened"
+  ],
+  "eat": [
+   "eats",
+   "ate"
+  ],
+  "learn": [
+   "learns",
+   "learned"
+  ],
+  "speak": [
+   "speaks",
+   "spoke"
+  ],
+  "study": [
+   "studies",
+   "studied"
+  ],
+  "teach": [
+   "teaches",
+   "taught"
+  ],
+  "send": [
+   "sends",
+   "sent"
+  ],
+  "submit": [
+   "submits",
+   "submitted"
+  ]
+ },
+ "gender": {
+  "ravi": "m",
+  "priya": "f",
+  "teacher": "m",
+  "friend": "m",
+  "student": "h",
+  "students": "pl",
+  "professor": "h"
+ }
+}
