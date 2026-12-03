@@ -8,7 +8,7 @@ from bhashasetu.lm.corpus import DOMAIN_QUERIES
 from bhashasetu.lm.ngram import BOS, EOS, UNK, NgramLM
 from studio.common import bar_chart, clean_text, concept_box, esc, note, table_html, try_this
 
-CORPORA = ["University queries (BhashaSetu, 41 sentences)", "Jane Austen — Emma (Project Gutenberg)",
+CORPORA = ["University queries (BhashaSetu, 40 sentences)", "Jane Austen — Emma (Project Gutenberg)",
            "Telugu sentences (NLTK Indian corpus)", "My uploaded .txt file"]
 _LM_CACHE = {}
 _GPT = {"pipe": None, "error": None}
@@ -159,7 +159,7 @@ def build_tab():
         "Generate from Emma with n = 1, then n = 3. Read both outputs aloud: what changes, and why?",
         "Set temperature to 0.1, then 2.0, keeping the same seed. Inspect step 1 each time — how do the bars change?",
         "Run the perplexity comparison. Why is MLE ∞ for n ≥ 2? Why does Kneser-Ney win?",
-        "With n = 4 on the 41 university queries, the output often copies a training sentence word for word. Why?"]))
+        "With n = 4 on the 40 university queries, the output often copies a training sentence word for word. Why?"]))
     state = gr.State({"steps": []})
 
     def run(c, up, nn, p, t, k, L, sd):
