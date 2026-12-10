@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTAL3502 NLP Lab — Experiments</title>
+<style>
+:root{--navy:#1B2A4A;--amber:#B7791F;--ink:#1A1F2B;--muted:#5B6475;--line:#DDE2EA;--bg:#F6F7FA}
+*{box-sizing:border-box} body{margin:0;font-family:Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--navy);color:#fff;padding:32px 24px 26px;border-bottom:5px solid var(--amber)}
+header .wrap,main{max-width:980px;margin:0 auto}
+header .kicker{color:#F2C14E;letter-spacing:.14em;font-size:13px;font-weight:700}
+header h1{margin:8px 0 6px;font-family:Cambria,Georgia,serif;font-size:32px}
+header p{margin:0;color:#D9DEE8}
+main{padding:24px}
+.how{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:20px;font-size:15px}
+.card{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.num{flex:0 0 52px;height:52px;border-radius:10px;background:var(--navy);color:#F2C14E;font:700 22px/52px Cambria,Georgia,serif;text-align:center}
+.body{flex:1;min-width:0} h2{margin:0;font-size:20px;color:var(--navy)}
+.meta{margin:2px 0 6px;color:var(--amber);font-weight:600;font-size:13px} .aim{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.45}
+.links{display:flex;flex-wrap:wrap;gap:8px} .links a{font-size:14px;text-decoration:none;color:var(--navy);border:1px solid var(--line);padding:6px 11px;border-radius:7px;background:#FAFBFD}
+.links a:hover{border-color:var(--navy)} .links a.colab{background:#F9AB00;border-color:#E37400;color:#1A1F2B;font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 30px}
+</style></head><body>
+<header><div class="wrap"><div class="kicker">BTAL3502 · NATURAL LANGUAGE PROCESSING LAB</div>
+<h1>Lab experiments</h1><p>B.Tech CSE (AI &amp; DS), VI semester · Dr. E. Ezhilarasan, The Apollo University</p></div></header>
+<main>
+<div class="how"><b>How to run:</b> click <b>▶ Open in Colab</b> → <b>Runtime ▸ Run all</b>. The first cell installs NLTK and downloads every resource. Notebooks are saved with their outputs, so you can see the expected results before you run them. Slides and manual links open the files in this repository folder.</div>
+<article class="card">
+  <div class="num">01</div>
+  <div class="body">
+    <h2>Word Analysis</h2>
+    <p class="meta">Week 1 · CO1, CO5</p>
+    <p class="aim">To analyse the words of a text: split it into sentences and words, count tokens and types, remove stop words, find the most frequent words and tokenise with regular expressions.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab01_Word_Analysis.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab01_Word_Analysis.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab01_Word_Analysis.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab01_Word_Analysis.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">02</div>
+  <div class="body">
+    <h2>Word Generation</h2>
+    <p class="meta">Week 2 · CO1, CO4</p>
+    <p class="aim">To generate inflected word forms from a root and grammatical features (number, tense, person) using spelling rules and an exception list, and to check the generated forms by analysing them back to their roots.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab02_Word_Generation.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab02_Word_Generation.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab02_Word_Generation.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab02_Word_Generation.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">03</div>
+  <div class="body">
+    <h2>Morphology</h2>
+    <p class="meta">Week 3 · CO1, CO5</p>
+    <p class="aim">To perform morphological analysis on a given text by tokenising it into words, assigning part-of-speech tags, and applying stemming and lemmatisation, to find the root form and grammatical role of each word.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab03_Morphology.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab03_Morphology.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab03_Morphology.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab03_Morphology.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">04</div>
+  <div class="body">
+    <h2>N-Grams</h2>
+    <p class="meta">Week 4 · CO3, CO5</p>
+    <p class="aim">To build unigram, bigram and trigram models from a small corpus, estimate maximum-likelihood probabilities, compute sentence probabilities and predict the next word.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab04_N_Grams.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab04_N_Grams.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab04_N_Grams.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab04_N_Grams.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">05</div>
+  <div class="body">
+    <h2>N-Gram Smoothing</h2>
+    <p class="meta">Week 5 · CO3, CO5</p>
+    <p class="aim">To solve the zero-probability problem of MLE n-gram models using add-one (Laplace) and add-k smoothing, and to compare MLE, Laplace and Kneser-Ney models by perplexity on held-out sentences.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab05_N_Gram_Smoothing.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab05_N_Gram_Smoothing.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab05_N_Gram_Smoothing.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab05_N_Gram_Smoothing.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">06</div>
+  <div class="body">
+    <h2>POS Tagging Hidden Markov Model</h2>
+    <p class="meta">Week 6 · CO3, CO5</p>
+    <p class="aim">To build a Hidden Markov Model (HMM) part-of-speech tagger: estimate transition and emission probabilities from a tagged corpus by counting, score tag sequences, and train and evaluate NLTK&#x27;s HMM tagger on the Penn Treebank.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab06_POS_Tagging_Hidden_Markov_Model.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab06_POS_Tagging_Hidden_Markov_Model.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab06_POS_Tagging_Hidden_Markov_Model.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab06_POS_Tagging_Hidden_Markov_Model.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">07</div>
+  <div class="body">
+    <h2>POS Tagging Viterbi Decoding</h2>
+    <p class="meta">Week 7 · CO3, CO5</p>
+    <p class="aim">To implement the Viterbi algorithm for HMM POS tagging, print the trellis of probabilities and back-pointers step by step, recover the best tag sequence, and verify it by brute-force enumeration and with NLTK&#x27;s HMM tagger.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab07_POS_Tagging_Viterbi_Decoding.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab07_POS_Tagging_Viterbi_Decoding.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab07_POS_Tagging_Viterbi_Decoding.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab07_POS_Tagging_Viterbi_Decoding.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">08</div>
+  <div class="body">
+    <h2>Building POS Tagger</h2>
+    <p class="meta">Week 8 · CO3, CO5</p>
+    <p class="aim">To build and evaluate a Part-of-Speech (POS) tagger using Python and NLP techniques.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab08_Building_POS_Tagger.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab08_Building_POS_Tagger.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab08_Building_POS_Tagger.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab08_Building_POS_Tagger.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">09</div>
+  <div class="body">
+    <h2>Chunking</h2>
+    <p class="meta">Week 9 · CO2, CO5</p>
+    <p class="aim">To perform chunking on a given sentence and extract noun phrases (NP) using NLTK.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab09_Chunking.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab09_Chunking.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab09_Chunking.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab09_Chunking.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article><article class="card">
+  <div class="num">10</div>
+  <div class="body">
+    <h2>Building Chunker</h2>
+    <p class="meta">Week 10 · CO3, CO5</p>
+    <p class="aim">To build a simple trainable chunker using NLTK and the CoNLL-2000 corpus.</p>
+    <div class="links">
+      <a class="colab" href="https://colab.research.google.com/github/ezhilmarch12-jpg/BTAT3502-NLP/blob/main/lab/Lab10_Building_Chunker.ipynb" target="_blank" rel="noopener">▶ Open in Colab</a>
+      <a href="slides/BTAL3502_Lab10_Building_Chunker.pdf">Slides (PDF)</a>
+      <a href="slides/BTAL3502_Lab10_Building_Chunker.pptx">Slides (PPTX)</a>
+      <a href="manual/BTAL3502_NLP_Lab_Manual.pdf">Manual</a>
+      <a href="Lab10_Building_Chunker.ipynb">Notebook file</a>
+    </div>
+  </div>
+</article>
+</main>
+<footer>Notebooks: <a href="https://github.com/ezhilmarch12-jpg/BTAT3502-NLP/tree/main/lab">github.com/ezhilmarch12-jpg/BTAT3502-NLP/tree/main/lab</a></footer>
+</body></html>

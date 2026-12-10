@@ -50,6 +50,20 @@ Mini-projects: [`docs/Studio_Project_Brief.md`](docs/Studio_Project_Brief.md)
 
 Each `weekNN/` folder holds the notebook (`.ipynb`), the slides (`.pptx` and `.pdf`) and the lab handout (`.pdf`).
 
+## NLP Lab (BTAL3502) — 10 experiments
+
+The lab course has its own folder, [`lab/`](lab/): ten Colab notebooks saved with outputs, a slide deck for each experiment (PPTX + PDF, with *Run in Google Colab* buttons), and the lab manual (PDF + Word).
+
+| No. | Experiment | No. | Experiment |
+|---|---|---|---|
+| 1 | Word Analysis | 6 | POS Tagging: Hidden Markov Model |
+| 2 | Word Generation | 7 | POS Tagging: Viterbi Decoding |
+| 3 | Morphology | 8 | Building POS Tagger |
+| 4 | N-Grams | 9 | Chunking |
+| 5 | N-Gram Smoothing | 10 | Building Chunker |
+
+See [`lab/README.md`](lab/README.md) for the Colab badge of each experiment.
+
 ## Run the notebooks
 
 **In Google Colab (recommended):** click the badge, then **File → Save a copy in Drive**, then **Runtime → Run all**.
@@ -73,6 +87,7 @@ python -c "from bhashasetu.app import build_ui; build_ui().launch()"   # the web
 BTAT3502-NLP/
 ├── README.md
 ├── week01 … week14/        slides (.pptx + .pdf), lab handout (.pdf), Colab notebook
+├── lab/                    NLP Lab (BTAL3502): 10 notebooks, slides/, manual/, index.html
 ├── mini-projects/unit1 … unit5/   starter code + task README for each unit's mini project
 ├── bhashasetu/             semester product: pipeline/ parser/ semantics/ lm/ mt/ clir/ summarizer/
 ├── studio/                 BhashaSetu Studio: app.py, tabs/ (one file per tab), assets/ (dictionaries, samples)
